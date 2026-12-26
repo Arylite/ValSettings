@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/ValSettings.Core/ValSettings.Core.csproj" />
+  <Project Path="src/ValSettings.App/ValSettings.App.csproj" />
+  <Project Path="tests/ValSettings.Tests/ValSettings.Tests.csproj" />
+</Solution>

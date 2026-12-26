@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6B70"/><stop offset="0.5" stop-color="#FF4655"/><stop offset="1" stop-color="#E32F47"/></linearGradient>
+    <linearGradient id="slate" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="184"><stop offset="0" stop-color="#7D90A3"/><stop offset="0.5" stop-color="#61748A"/><stop offset="1" stop-color="#485A6C"/></linearGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+    <path id="front" d="M72 112A40 40 0 0 1 112 72L208 72A40 40 0 0 1 248 112L248 183.03A12 12 0 0 1 244.49 191.51L191.51 244.49A12 12 0 0 1 183.03 248L112 248A40 40 0 0 1 72 208Z"/>
+    <clipPath id="backClip"><path d="M8 48A40 40 0 0 1 48 8L144 8A40 40 0 0 1 184 48L184 119.03A12 12 0 0 1 180.49 127.51L127.51 180.49A12 12 0 0 1 119.03 184L48 184A40 40 0 0 1 8 144Z"/></clipPath>
+    <mask id="rim" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256">
+      <use href="#front" fill="#fff"/>
+      <use href="#front" y="2" fill="#000"/>
+    </mask>
+  </defs>
+  <g clip-path="url(#backClip)">
+    <rect width="256" height="256" fill="url(#slate)"/>
+    <use href="#front" y="4" fill="#0F1923" fill-opacity="0.6" filter="url(#blur)"/>
+  </g>
+  <use href="#front" fill="url(#red)"/>
+  <rect width="256" height="256" fill="#fff" fill-opacity="0.35" mask="url(#rim)"/>
+  <g fill="#ECE8E1">
+    <rect x="152" y="96" width="16" height="44" rx="4"/>
+    <rect x="152" y="180" width="16" height="44" rx="4"/>
+    <rect x="96" y="152" width="44" height="16" rx="4"/>
+    <rect x="180" y="152" width="44" height="16" rx="4"/>
+  </g>
+</svg>

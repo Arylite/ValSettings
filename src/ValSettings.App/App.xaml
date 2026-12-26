@@ -1,0 +1,29 @@
+<Application x:Class="ValSettings.App.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="Views/MainWindow.xaml"
+             ThemeMode="System">
+    <Application.Resources>
+        <!-- Fluent controls, VALORANT red. -->
+        <SolidColorBrush x:Key="AccentButtonBackground" Color="#FF4655" />
+        <SolidColorBrush x:Key="AccentButtonBackgroundPointerOver" Color="#E63E4C" />
+        <SolidColorBrush x:Key="AccentButtonBackgroundPressed" Color="#CC3744" />
+        <SolidColorBrush x:Key="AccentButtonForeground" Color="White" />
+        <SolidColorBrush x:Key="AccentButtonForegroundPointerOver" Color="White" />
+        <SolidColorBrush x:Key="AccentButtonForegroundPressed" Color="White" />
+        <SolidColorBrush x:Key="CheckBoxCheckBackgroundFillChecked" Color="#FF4655" />
+        <SolidColorBrush x:Key="CheckBoxCheckBackgroundFillCheckedPointerOver" Color="#E63E4C" />
+        <SolidColorBrush x:Key="CheckBoxCheckBackgroundFillCheckedPressed" Color="#CC3744" />
+        <SolidColorBrush x:Key="CheckBoxCheckBackgroundFillIndeterminate" Color="#FF4655" />
+        <SolidColorBrush x:Key="CheckBoxCheckBackgroundFillIndeterminatePointerOver" Color="#E63E4C" />
+        <SolidColorBrush x:Key="CheckBoxCheckBackgroundFillIndeterminatePressed" Color="#CC3744" />
+        <SolidColorBrush x:Key="CheckBoxCheckBackgroundStrokeChecked" Color="#FF4655" />
+        <SolidColorBrush x:Key="CheckBoxCheckBackgroundStrokeIndeterminate" Color="#FF4655" />
+        <SolidColorBrush x:Key="CheckBoxCheckGlyphForeground" Color="White" />
+        <SolidColorBrush x:Key="AccentTextFillColorPrimaryBrush" Color="#FF4655" />
+        <SolidColorBrush x:Key="ProgressBarForeground" Color="#FF4655" />
+        <SolidColorBrush x:Key="ComboBoxItemPillFillBrush" Color="#FF4655" />
+        <SolidColorBrush x:Key="ListViewItemPillFillBrush" Color="#FF4655" />
+        <SolidColorBrush x:Key="TextControlFocusedBorderBrush" Color="#FF4655" />
+    </Application.Resources>
+</Application>
